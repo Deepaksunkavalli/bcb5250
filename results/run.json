@@ -1,0 +1,40 @@
+{
+  "inputs": [
+    {
+      "url": "https://raw.githubusercontent.com/Illumina/hap.py/84011695b2ff2406c16a335106db6831fb67fdfe/example/happy/PG_NA12878_chr21.vcf.gz",
+      "sha256": "a69c13262fbe21c690bf8c3ab33977bd0257c70777a50d6a79bcfac2e88298e7"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Illumina/hap.py/84011695b2ff2406c16a335106db6831fb67fdfe/example/happy/NA12878_chr21.vcf.gz",
+      "sha256": "93ba1801c0a65ecf20eaf73e9383636d3fda5a3d013caa9b2037aad25ab3f38e"
+    },
+    {
+      "url": "https://raw.githubusercontent.com/Illumina/hap.py/84011695b2ff2406c16a335106db6831fb67fdfe/example/happy/PG_Conf_chr21.bed.gz",
+      "sha256": "bc94994a5cac62c2f88c306f2e2c1c8d9d21772438f8494fdd6096c2880ebc87"
+    }
+  ],
+  "region": "hg19 chr21",
+  "last_development_base_1based": 30000000,
+  "complex_flank_bp": 5,
+  "additional_precision_target": 0.99,
+  "min_extra_calls": 200,
+  "vqslod_grid": [
+    0.5,
+    0,
+    -0.5,
+    -0.6,
+    -0.75,
+    -1,
+    -1.25,
+    -1.5,
+    -1.75,
+    -2,
+    -2.5,
+    -3,
+    -4,
+    -5,
+    -10,
+    -20
+  ],
+  "selected_cutoff": -3
+}

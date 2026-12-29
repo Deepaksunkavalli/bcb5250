@@ -1,0 +1,3 @@
+split,cutoff,added,correct,errors,added_precision
+development,-3,1656,1640,16,0.990338164
+holdout,-3,1082,1067,15,0.986136784

@@ -1,0 +1,15 @@
+source,measure,count
+truth,vcf_rows,65402
+truth,snv_rows,54586
+truth,other_rows,10816
+truth,unusable_truth_snv_rows,2176
+query,vcf_rows,101524
+query,snv_rows,89954
+query,other_rows,11570
+query,nonvariant_or_unsupported_gt,32
+confidence,bases,33466476
+panel,candidate_sites,90133
+panel,outside_confidence,37239
+panel,complex_neighborhood,918
+panel,ambiguous,128
+panel,eligible_sites,51848
