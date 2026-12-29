@@ -1,0 +1,4 @@
+trait,source_file,rows,unique_ids,autosomes,snvs,other_variants,shared_with_dx,shared_by_all,outside_common,sha256
+abeta,Abeta42_sub.csv,821,821,22,792,29,821,821,0,e7e8331d9cf1122bc122d40e3e7141c2046af48fbcde97ca24f639f08cee1de3
+ptau,pTau_sub.csv,870,870,22,841,29,835,821,49,c61524a3370131f6c6cd47b0e4e1f453b979e496c91adf2586eaeaaf844e74a7
+dx,Diagnosis_sub.csv,835,835,22,806,29,835,821,14,5c315e1ec60ac07aea70b8314cc7d4e39bfe8b329f8277e8e6d25d54d3d9976c
